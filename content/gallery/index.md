@@ -20,6 +20,15 @@ header:
 #   `image` is the file name exactly as it is on disk.
 gallery_item:
   - album: group
+    image: winter-bash-2026.jpg
+    caption: ISTA Winter Bash photo booth, December 2026
+  - album: group
+    image: laser-tag-2026.jpg
+    caption: Group laser tag outing, December 2026
+  - album: group
+    image: musikverein-2025.jpg
+    caption: Group concert outing at the Musikverein, Vienna, November 2025
+  - album: group
     image: biking-trip-2026.jpg
     caption: Group biking trip, May 2026
   - album: group

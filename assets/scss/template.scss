@@ -35,8 +35,9 @@
   }
 }
 
-// Funding page: collapsible sections of past awards
-details.funding-past {
+// Funding page: collapsible sections (past awards, long project descriptions)
+details.funding-past,
+details.funding-details {
   border: 1px solid rgba(0, 0, 0, 0.12);
   border-radius: 6px;
   padding: 0.5rem 1rem;
