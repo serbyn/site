@@ -21,7 +21,7 @@ organizations:
     url: 'ista.ac.at'
 
 # Short bio (displayed in user profile at end of posts)
-bio: E. joined the group in fall 2023 and is working on degenerate subspaces of fragmented quantum many-body systems. 
+bio: E. was a postdoc in the group from fall 2023 to 2026, working on degenerate subspaces of fragmented quantum many-body systems. 
 
 interests:
   - Quantum many-body physics 
@@ -49,6 +49,6 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Researchers
+  - Alumni
 ---
-E. joined the group in fall 2023 and is working on degenerate subspaces of fragmented quantum many-body systems. 
+E. was a postdoc in the group from fall 2023 to 2026, working on degenerate subspaces of fragmented quantum many-body systems. 
