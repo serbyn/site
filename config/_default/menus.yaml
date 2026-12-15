@@ -15,7 +15,7 @@ main:
     weight: 40
   - name: Highlights
     url: post
-    weight: 50
+    weight: 25
   - name: Funding
     url: funding
     weight: 55
